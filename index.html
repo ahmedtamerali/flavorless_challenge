@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hack club flavorless</title>
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <center>
+    <h1>Hack club flavorless challenge</h1>
+  </center>
+
+  <h2>My tasks:-</h2>
+
+  <section id="task_list" style="border: solid black 2px;">
+    you have <span id="task_num">0</span> tasks to do.
+    <br><br>
+    <div id="tasks_container"></div>
+    <br>
+    <label for="task_input"> add task:</label>
+    <input type="text" id="task_input" name="task_input">
+    <button onclick="add()">add </button>
+    <br>
+  </section>
+
+
+  <br>
+  <div>
+    <p id="task_text">tasks progress:-</p>
+    <progress id="progress_bar" value="0" max="0"></progress> <span id="task_bar">0%</span>
+    <br> 
+  </div>
+</body>
+</html>
